@@ -1,1 +1,19 @@
-Welcome to the GoNTAkun wiki!
+
+## 環境構築
+環境そのものはVagrantをそのまま流用すると前提で。
+
+### Goのインストール
+Goは1.5を使う予定ですが、バージョンの切り替えを容易にするためにgvmを使おうと思います。
+http://qiita.com/isaoshimizu/items/1a5d51aed98a57a9bcd4
+
+### 使うパッケージ
+- gin vs goji
+  - [goji](https://github.com/zenazn/goji)
+  - [gin](https://github.com/gin-gonic/gin)
+- ORマッパーは[gorm](https://github.com/jinzhu/gorm)でいいかな。
+- 後は必要に応じて適宜追加
+
+## 参考資料とか
+- http://qiita.com/masahikoofjoyto/items/b2e6c2cad447e48f91ee
+- http://qiita.com/isaoshimizu/items/1a5d51aed98a57a9bcd4
+- http://www.slideshare.net/hico_horiuchi/ginbindatawebapp
