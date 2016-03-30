@@ -8,9 +8,9 @@ Goは1.5を使う予定ですが、バージョンの切り替えを容易にす
 http://qiita.com/isaoshimizu/items/1a5d51aed98a57a9bcd4
 
 ### 使うパッケージ
-- gin vs goji
-  - [goji](https://github.com/zenazn/goji)
-  - [gin](https://github.com/gin-gonic/gin)
+- Echo
+  - [github](https://github.com/labstack/echo)
+  - [doc](http://labstack.com/echo)
 - ORマッパーは[gorm](https://github.com/jinzhu/gorm)でいいかな。
 - 後は必要に応じて適宜追加
 
