@@ -18,3 +18,4 @@ http://qiita.com/isaoshimizu/items/1a5d51aed98a57a9bcd4
 - http://qiita.com/masahikoofjoyto/items/b2e6c2cad447e48f91ee
 - http://qiita.com/isaoshimizu/items/1a5d51aed98a57a9bcd4
 - http://www.slideshare.net/hico_horiuchi/ginbindatawebapp
+- https://github.com/Shaked/GoVagrant
