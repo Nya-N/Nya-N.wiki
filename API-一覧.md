@@ -37,3 +37,19 @@ id は 生成されたコメントID
 | format   | https://github.com/syo-sa1982/GoNTAkun/blob/master/public/api/join_post.json                                            |
 
 id は 生成された参加ID
+
+# イベント参加の削除
+|    |                                                                                                             |
+|----------|-------------------------------------------------------------------------------------------------------------------------|
+| apiUrl   | /api/join/:join_id                                                                                                              |
+| method   | DELETE    |
+| param    | なし |
+| format   | https://github.com/syo-sa1982/GoNTAkun/blob/master/public/api/join/1_delete.json                                            |
+
+# コメントの削除
+|    |                                                                                                             |
+|----------|-------------------------------------------------------------------------------------------------------------------------|
+| apiUrl   | /api/comment/:comment_id                                                                                                              |
+| method   | DELETE    |
+| param    | なし |
+| format   | https://github.com/syo-sa1982/GoNTAkun/blob/master/public/api/comment/1_delete.json                                            |
