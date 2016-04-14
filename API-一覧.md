@@ -13,8 +13,27 @@ prev_id, next_id はページングに使う。next_id は次のページの最�
 |----------|-------------------------------------------------------------------------------------------------------------------------|
 | apiUrl   | /api/event                                                                                                              |
 | method   | POST    |
-| param    |  |
+| param    | https://github.com/syo-sa1982/GoNTAkun/blob/master/src/js/model/event.js#L96-102 |
 | format   | https://github.com/syo-sa1982/GoNTAkun/blob/master/public/api/event_post.json                                            |
 
-
 id は 生成されたイベントID
+
+# コメント投稿
+|    |                                                                                                             |
+|----------|-------------------------------------------------------------------------------------------------------------------------|
+| apiUrl   | /api/comment                                                                                                              |
+| method   | POST    |
+| param    | https://github.com/syo-sa1982/GoNTAkun/blob/master/src/js/model/comment.js#L42-44 |
+| format   | https://github.com/syo-sa1982/GoNTAkun/blob/master/public/api/comment_post.json                                            |
+
+id は 生成されたコメントID
+
+# イベント参加
+|    |                                                                                                             |
+|----------|-------------------------------------------------------------------------------------------------------------------------|
+| apiUrl   | /api/join                                                                                                              |
+| method   | POST    |
+| param    | https://github.com/syo-sa1982/GoNTAkun/blob/master/src/js/model/join.js#L40-41 |
+| format   | https://github.com/syo-sa1982/GoNTAkun/blob/master/public/api/join_post.json                                            |
+
+id は 生成された参加ID
