@@ -53,3 +53,19 @@ id は 生成された参加ID
 | method   | DELETE    |
 | param    | なし |
 | format   | https://github.com/syo-sa1982/GoNTAkun/blob/master/public/api/comment/1_delete.json                                            |
+
+# コメントの削除
+|    |                                                                                                             |
+|----------|-------------------------------------------------------------------------------------------------------------------------|
+| apiUrl   | /api/comment/:comment_id                                                                                                              |
+| method   | DELETE    |
+| param    | なし |
+| format   | https://github.com/syo-sa1982/GoNTAkun/blob/master/public/api/comment/1_delete.json                                            |
+
+# イベントの詳細の取得
+|    |                                                                                                             |
+|----------|-------------------------------------------------------------------------------------------------------------------------|
+| apiUrl   | /api/event/:id                                                                                                              |
+| method   | DELETE    |
+| param    | なし |
+| format   | https://github.com/syo-sa1982/GoNTAkun/blob/master/public/api/event/1_delete.json                                            |
