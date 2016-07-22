@@ -4,6 +4,7 @@
 ```
 {
     "status": "success",
+    "cookie": "hoge",
     "version": 1,
     "error_code": 0,
     "response": {
