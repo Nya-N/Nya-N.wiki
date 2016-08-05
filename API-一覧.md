@@ -1,7 +1,7 @@
 # ログイン情報取得
 |    |                                                                                                             |
 |----------|-------------------------------------------------------------------------------------------------------------------------|
-| apiUrl   | /api/get_account                                                                                                              |
+| apiUrl   | /api/account                                                                                                              |
 | method   | GET    |
 | param    |  |
 | format   | https://github.com/syo-sa1982/GoNTAkun/blob/master/public/api/get_account_get.json                                            |
